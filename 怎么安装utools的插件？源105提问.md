@@ -4,7 +4,8 @@ utools 下开源插件（github 上搜 utools 能搜到的一些utools插件）�
 git clone xxxx
 修改 plugin.json 为 package.json
 检测 package.json 内容，需满足一下要求：
-`{
+```
+{
   "name": "rubick-ui-plugin-demo",
   "pluginName": "插件demo",
   "description": "rubick ui 插件demo",
@@ -25,7 +26,8 @@ git clone xxxx
       ]
     }
   ]
-}`
+}
+```
 
 这样就把这个开源插件改成了你自己的，自己的插件如何安装到rubick，就可以直接根据 rubick 文档来了：https://rubickcenter.github.io/rubick/dev/#%E5%BC%80%E5%8F%91-ui-%E6%8F%92%E4%BB%B6
 
