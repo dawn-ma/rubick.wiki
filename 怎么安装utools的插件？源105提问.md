@@ -1,9 +1,9 @@
-utools 下开源插件（github 上搜 utools 能搜到的一些utools插件）使用方法：
+utools 开源插件（github 上搜 utools 能搜到的一些utools插件）使用方法：
 第一步需要把 utools 插件修改为自己的插件：
 
-git clone xxxx
-修改 plugin.json 为 package.json
-检测 package.json 内容，需满足一下要求：
+    1. git clone xxxx
+    2. 修改 plugin.json 为 package.json
+    3. 检测 package.json 内容，需满足一下要求：
 ```
 {
   "name": "rubick-ui-plugin-demo",
